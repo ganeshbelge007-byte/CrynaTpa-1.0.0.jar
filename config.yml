@@ -1,0 +1,58 @@
+# ==========================================
+#   CrynaTpa - config.yml
+#   Change anything, then run /crynatpa reload
+#   Colors use MiniMessage: <red>, <#ffcc00>, <gradient:red:blue>...
+# ==========================================
+
+# How many seconds a request stays valid
+request-timeout: 60
+
+# Seconds to wait before teleporting (0 = instant)
+teleport-delay: 3
+
+# Seconds a player must wait between sending requests (0 = off)
+cooldown: 10
+
+# Cancel the teleport if the player moves / takes damage while waiting
+cancel-on-move: true
+cancel-on-damage: true
+
+# Allow TPA between different worlds (overworld, nether, end...)
+allow-cross-world: true
+
+# Play small sounds on request / teleport
+sounds: true
+
+# Added in front of every message. Set to "" to remove.
+prefix: "<gradient:#f5c542:#ffffff><bold>CrynaTpa</bold></gradient> <dark_gray>»</dark_gray> "
+
+# Placeholders: <player> = other player's name, <seconds> = time
+messages:
+  player-only: "<red>Only players can use this command."
+  no-permission: "<red>You don't have permission."
+  player-not-found: "<red>That player is not online."
+  usage-tpa: "<gray>Usage: <white>/tpa <player>"
+  usage-tpahere: "<gray>Usage: <white>/tpahere <player>"
+  cannot-self: "<red>You can't send a request to yourself."
+  requests-disabled: "<red><player> is not accepting teleport requests."
+  cross-world-disabled: "<red>Teleporting between worlds is disabled."
+  cooldown: "<red>Wait <yellow><seconds>s</yellow> before sending another request."
+  request-sent: "<gray>Request sent to <gold><player></gold>. It expires in <yellow><seconds>s</yellow>."
+  request-received: "<gold><player></gold> <gray>wants to teleport <white>to you</white>. <click:run_command:/tpaccept><green><bold>[ACCEPT]</bold></green></click> <click:run_command:/tpdeny><red><bold>[DENY]</bold></red></click>"
+  request-received-here: "<gold><player></gold> <gray>wants you to teleport <white>to them</white>. <click:run_command:/tpaccept><green><bold>[ACCEPT]</bold></green></click> <click:run_command:/tpdeny><red><bold>[DENY]</bold></red></click>"
+  no-request: "<red>You have no pending request."
+  request-accepted: "<green>You accepted <gold><player></gold>'s request."
+  request-accepted-sender: "<gold><player></gold> <green>accepted your request."
+  request-denied: "<gray>You denied <gold><player></gold>'s request."
+  request-denied-sender: "<gold><player></gold> <red>denied your request."
+  request-cancelled: "<gray>Your request was cancelled."
+  request-expired: "<gray>Your request to <gold><player></gold> expired."
+  request-expired-target: "<gray>The request from <gold><player></gold> expired."
+  no-outgoing: "<red>You have no outgoing request."
+  teleporting-in: "<gray>Teleporting in <yellow><seconds>s</yellow>... <dark_gray>(don't move)"
+  teleport-cancelled: "<red>Teleport cancelled."
+  teleported: "<green>Teleported!"
+  toggle-on: "<green>You are now accepting teleport requests."
+  toggle-off: "<red>You are no longer accepting teleport requests."
+  reloaded: "<green>CrynaTpa config reloaded."
+  help: "<gray>/crynatpa reload <dark_gray>- <gray>reload config"

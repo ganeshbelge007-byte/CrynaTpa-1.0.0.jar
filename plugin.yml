@@ -1,0 +1,51 @@
+name: CrynaTpa
+version: 1.0.0
+main: com.crynatpa.CrynaTpa
+api-version: '26.3'
+description: Simple TPA plugin with easy configuration and easy setup
+
+commands:
+  tpa:
+    description: Request to teleport to a player
+    usage: /tpa <player>
+    permission: crynatpa.use
+  tpahere:
+    description: Request a player to teleport to you
+    usage: /tpahere <player>
+    permission: crynatpa.use
+  tpaccept:
+    description: Accept a teleport request
+    usage: /tpaccept [player]
+    aliases: [tpyes]
+    permission: crynatpa.use
+  tpdeny:
+    description: Deny a teleport request
+    usage: /tpdeny [player]
+    aliases: [tpno]
+    permission: crynatpa.use
+  tpcancel:
+    description: Cancel your outgoing teleport request
+    usage: /tpcancel
+    permission: crynatpa.use
+  tptoggle:
+    description: Turn incoming teleport requests on or off
+    usage: /tptoggle
+    permission: crynatpa.use
+  crynatpa:
+    description: CrynaTpa admin command
+    usage: /crynatpa reload
+    permission: crynatpa.admin
+
+permissions:
+  crynatpa.use:
+    description: Use all TPA commands
+    default: true
+  crynatpa.admin:
+    description: Reload the plugin
+    default: op
+  crynatpa.bypass.cooldown:
+    description: Skip the request cooldown
+    default: op
+  crynatpa.bypass.delay:
+    description: Teleport instantly, no warmup
+    default: op
